@@ -183,6 +183,12 @@ Esto ejecuta las cuatro métricas sobre los dos conjuntos de datos del
 trabajo (metagenómico y *E. coli* consenso) y genera las figuras y
 tablas CSV correspondientes en el directorio actual.
 
+## Limitaciones y alcance
+
+- **Un único estudio público y pocas réplicas.** Todos los datos proceden de NASA OSD-84 (3 misiones, *Flight* frente a *Ground*). El resultado negativo significa *que no se detecta efecto con estos datos*, no que el vuelo espacial no tenga ningún efecto.
+- **Genomas consenso guiados por referencia.** Los genomas consenso de *E. coli* se construyen con `bcftools consensus` sobre NC_000913.3, por lo que recogen variantes puntuales e indels pequeños, pero no reordenamientos estructurales grandes.
+- **Script, no paquete.** `TFM.py` no tiene interfaz de línea de comandos: las rutas de datos y la semilla se editan al final del fichero. El repositorio aún no incluye tests automatizados.
+
 ## Cómo citar
 
 Si utilizas este código, cita el Trabajo de Fin de Máster:

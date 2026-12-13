@@ -48,6 +48,12 @@ python TFM.py
 
 You can skip steps 1–3 by downloading the consensus genomes from [Zenodo](https://doi.org/10.5281/zenodo.21242575). Random seed: `42`.
 
+## Limitations and scope
+
+- **One public study, few replicates.** All data come from NASA OSD-84 (3 missions, *Flight* vs. *Ground*). The negative result means *no detectable effect with these data*, not proof that spaceflight has no effect.
+- **Reference-guided consensus genomes.** The *E. coli* consensus genomes are built with `bcftools consensus` on NC_000913.3, so they capture point variants and small indels but not large structural rearrangements.
+- **Script, not package.** `TFM.py` has no command-line interface: data paths and the random seed are edited at the bottom of the file. There is no automated test suite in this repository yet.
+
 ## Stack
 
 Python 3.11+ · NumPy · pandas · SciPy · Matplotlib · Biopython · minimap2 · SAMtools · BCFtools · Flye
